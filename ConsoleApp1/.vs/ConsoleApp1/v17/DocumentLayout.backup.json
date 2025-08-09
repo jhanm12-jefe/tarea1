@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A371A7D-A8EF-42BC-BDE7-0D568624D5FA}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\jhanm\\onedrive\\escritorio\\tarea\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A371A7D-A8EF-42BC-BDE7-0D568624D5FA}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A371A7D-A8EF-42BC-BDE7-0D568624D5FA}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\jhanm\\onedrive\\escritorio\\tarea\\consoleapp1\\consoleapp1\\vector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A371A7D-A8EF-42BC-BDE7-0D568624D5FA}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\vector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A371A7D-A8EF-42BC-BDE7-0D568624D5FA}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\jhanm\\onedrive\\escritorio\\tarea\\consoleapp1\\consoleapp1\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A371A7D-A8EF-42BC-BDE7-0D568624D5FA}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Mesa.cs",
+              "DocumentMoniker": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\ConsoleApp1\\Mesa.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Mesa.cs",
+              "ToolTip": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\ConsoleApp1\\Mesa.cs",
+              "RelativeToolTip": "ConsoleApp1\\Mesa.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T01:30:42.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vector.cs",
+              "DocumentMoniker": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\ConsoleApp1\\Vector.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Vector.cs",
+              "ToolTip": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\ConsoleApp1\\Vector.cs",
+              "RelativeToolTip": "ConsoleApp1\\Vector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T00:56:04.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\jhanm\\OneDrive\\Escritorio\\tarea\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T00:53:47.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
